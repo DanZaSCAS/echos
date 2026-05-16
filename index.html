@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="theme-color" content="#13100a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Echoes">
+  <meta name="description" content="One album. One year. Every day.">
+  <title>Echoes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #c8a055;
+      --gold-light: #e8d080;
+      --gold-dim: rgba(200,160,85,0.15);
+      --gold-border: rgba(200,160,85,0.25);
+      --dark: #13100a;
+      --dark-2: #1c1810;
+      --cream: #faf6ef;
+      --cream-2: #f0ebe0;
+      --cream-3: #e8dfc8;
+      --ink: #2a2010;
+      --ink-2: #6a5a3a;
+      --ink-3: #a09070;
+      --ink-4: #c8c0a8;
+    }
+
+    html, body {
+      height: 100%;
+      background: #111;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    /* ── APP SHELL ── */
+    #app {
+      width: 100%;
+      max-width: 390px;
+      min-height: 100vh;
+      background: var(--cream);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* ── DARK HEADER ZONE ── */
+    .top {
+      background: var(--dark);
+      flex-shrink: 0;
+    }
+
+    /* colour wash — changes per album */
+    .top-wash {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 220px;
+      opacity: 0.07;
+      pointer-events: none;
+      transition: background 1.2s ease;
+    }
+
+    .nav {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px 0;
+    }
+
+    .wordmark {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+
+    .streak {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      color: var(--gold);
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .date-line {
+      padding: 5px 20px 0;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #3a3020;
+    }
+
+    /* listener count */
+    .listener-count {
+      padding: 8px 20px 0;
+      font-size: 12px;
+      color: #4a3d28;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    @keyframes yearin {
+      from { opacity:0; transform:translateY(10px); }
+      to   { opacity:0.95; transform:translateY(0); }
+    }
+    .listener-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.8); }
+    }
+    .listener-num { color: var(--gold); font-weight: 500; }
+
+    /* hero */
+    .hero {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      padding: 14px 20px 16px;
+      position: relative;
+    }
+
+    .vinyl {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: conic-gradient(from 0deg,#080808 0%,#181818 12%,#080808 25%,#121212 37%,#080808 50%,#181818 62%,#080808 75%,#121212 87%,#080808 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 1.5px #2a2010, 0 6px 20px rgba(0,0,0,0.6);
+    }
+    .vinyl.spin { animation: vspin 2.8s linear infinite; }
+    @keyframes vspin { to { transform: rotate(360deg); } }
+    .vinyl-label {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #f0da88 0%, #c8a055 55%, #7a5810 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .vinyl-hole {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--dark);
+    }
+
+    .album-info { flex: 1; min-width: 0; }
+    .album-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #f2e8d0;
+      line-height: 1.15;
+      margin-bottom: 3px;
+    }
+    .album-artist { font-size: 12px; color: #6a5a3a; margin-bottom: 8px; }
+    .album-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+    .tag {
+      font-size: 9px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 20px;
+      background: var(--gold-dim);
+      color: var(--gold);
+      border: 1px solid var(--gold-border);
+    }
+
+    /* now playing strip */
+    .now-playing {
+      padding: 0 20px 16px;
+    }
+    .np-label {
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #3a3020;
+      margin-bottom: 5px;
+    }
+    .np-name {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 16px;
+      color: #e8d8b0;
+      margin-bottom: 8px;
+      transition: opacity 0.4s ease;
+    }
+    .prog-rail {
+      height: 2px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 2px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .prog-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #8a6010, #c8a055);
+      border-radius: 2px;
+      transition: width 0.1s linear;
+    }
+    .dots { display: flex; gap: 6px; }
+    .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      transition: all 0.5s ease;
+    }
+    .dot.active { background: var(--gold); width: 18px; border-radius: 3px; }
+    .dot.done { background: rgba(200,160,85,0.4); }
+
+    /* ── CREAM BODY ── */
+    .body { background: var(--cream); flex: 1; }
+
+    /* track list */
+    .tracks { padding: 16px 20px 12px; }
+    .tracks-lbl {
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      margin-bottom: 10px;
+    }
+    .track {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--cream-3);
+      opacity: 0.35;
+      transition: opacity 0.5s ease;
+    }
+    .track.active { opacity: 1; }
+    .track.done { opacity: 0.65; }
+    .tr-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      background: var(--cream-3);
+      color: var(--ink-3);
+      flex-shrink: 0;
+      transition: all 0.4s ease;
+    }
+    .tr-num.active { background: var(--dark); color: var(--gold); }
+    .tr-num.done { background: var(--gold); color: var(--dark); font-size: 11px; }
+    .tr-info { flex: 1; min-width: 0; }
+    .tr-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .tr-mood { font-size: 10px; color: var(--ink-3); margin-top: 1px; }
+    .tr-dur { font-size: 11px; color: var(--ink-4); flex-shrink: 0; font-variant-numeric: tabular-nums; }
+
+    /* reactions */
+    .rx-wrap {
+      padding: 14px 20px 16px;
+      border-top: 1px solid var(--cream-3);
+    }
+    .rx-lbl {
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      margin-bottom: 10px;
+    }
+    .rx-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .rx-btn {
+      padding: 16px 10px 13px;
+      background: #fff;
+      border: 1px solid var(--cream-3);
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      min-height: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .rx-btn:active { transform: scale(0.95); }
+    .rx-btn.tapped { background: #fdf5e6; border-color: var(--gold); }
+    .rx-icon { font-size: 26px; margin-bottom: 6px; }
+    .rx-text { font-size: 11px; color: var(--ink-2); line-height: 1.35; }
+    .rx-btn.tapped .rx-text { color: #8a6020; }
+    .rx-count { font-size: 10px; color: var(--ink-4); margin-top: 4px; transition: color 0.2s; }
+    .rx-btn.tapped .rx-count { color: var(--gold); }
+
+    /* unlock / share */
+    .unlock {
+      margin: 0 20px 20px;
+      padding: 16px;
+      background: #fff;
+      border: 1px solid var(--cream-3);
+      border-radius: 14px;
+      display: none;
+    }
+    .unlock-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .share-card {
+      background: var(--dark);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .sc-day {
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #4a3d28;
+      margin-bottom: 3px;
+    }
+    .sc-album {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      color: #e8d8a0;
+    }
+    .sc-checks { font-size: 14px; color: var(--gold); margin-top: 6px; letter-spacing: 0.06em; }
+    .sc-rx { font-size: 11px; color: #7a6a4a; margin-top: 4px; min-height: 16px; line-height: 1.5; }
+    .sc-url { font-size: 9px; color: #3a3020; margin-top: 5px; letter-spacing: 0.06em; }
+
+    .btn-row { display: flex; gap: 8px; }
+    .btn {
+      flex: 1;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border: none;
+      transition: opacity 0.15s;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn.primary { background: var(--dark); color: var(--gold); }
+    .btn.secondary { background: var(--cream-2); color: var(--ink-2); }
+    .copied-msg {
+      text-align: center;
+      font-size: 11px;
+      color: var(--gold);
+      margin-top: 8px;
+      display: none;
+    }
+
+    /* platform buttons */
+    .platforms {
+      display: none;
+      gap: 8px;
+      padding: 0 20px 24px;
+    }
+    .plat {
+      flex: 1;
+      padding: 11px 6px;
+      background: #fff;
+      border: 1px solid var(--cream-3);
+      border-radius: 10px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--ink-2);
+      cursor: pointer;
+      transition: all 0.15s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .plat svg { width: 18px; height: 18px; }
+    .plat:hover { background: #fdf5e6; color: #8a6020; border-color: var(--gold); }
+
+    /* loading state */
+    .loading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 18px;
+      background: var(--dark);
+    }
+  </style>
+</head>
+<body>
+
+<div id="app">
+  <div class="loading" id="loading">Loading today's album...</div>
+</div>
+
+<script>
+// ─────────────────────────────────────────────
+// ALBUM DATA
+// Loaded from external albums.json file
+// ─────────────────────────────────────────────
+let ALBUMS = [];
+
+// ─────────────────────────────────────────────
+// REACTION LABELS
+// ─────────────────────────────────────────────
+const RX = [
+  { icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 9 15"/></svg>`, text: "Takes me back" },
+  { icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>`, text: "Still slaps" },
+  { icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`, text: "Forgot about this" },
+  { icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`, text: "Sending this" }
+];
+
+// Fake reaction counts (replace with real backend later)
+const BASE_COUNTS = [2400, 1800, 891, 543];
+
+// ─────────────────────────────────────────────
+// STATE
+// ─────────────────────────────────────────────
+let album = null;
+let current = 0;
+let progress = 0;
+let timer = null;
+let tapped = [false, false, false, false];
+let counts = [...BASE_COUNTS];
+let dayNumber = 47; // increment this daily, or compute from a start date
+
+// ─────────────────────────────────────────────
+// HELPERS
+// ─────────────────────────────────────────────
+function todayStr() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function fmt(n) {
+  return n >= 1000 ? (n / 1000).toFixed(1) + 'k' : String(n);
+}
+
+function fmtDate(d) {
+  return d.toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' });
+}
+
+function fmtSecs(secs) {
+  const m = Math.floor(secs / 60);
+  const s = secs % 60;
+  return m + ':' + (s < 10 ? '0' : '') + s;
+}
+
+function getAlbum() {
+  const today = todayStr();
+  return ALBUMS.find(a => a.date === today) || ALBUMS[0];
+}
+
+// ─────────────────────────────────────────────
+// BUILD UI
+// ─────────────────────────────────────────────
+function buildUI() {
+  album = getAlbum();
+  counts = [...BASE_COUNTS].map(c => c + Math.floor(Math.random() * 200));
+
+  const app = document.getElementById('app');
+  // set year display after template renders
+  setTimeout(() => {
+    const yd = document.getElementById('year-display');
+    if (yd) yd.textContent = album.year;
+  }, 50);
+  app.innerHTML = `
+    <!-- DARK TOP ZONE -->
+    <div class="top">
+      <div class="top-wash" id="wash"
+        style="background: radial-gradient(ellipse at top left, ${album.wash[0]} 0%, ${album.wash[1]} 100%)">
+      </div>
+
+      <div class="nav">
+        <div class="wordmark">Echoes <span style="font-size:14px;color:rgba(200,160,85,0.4)">·</span></div>
+        <div class="streak">🔥 <span>7</span></div>
+      </div>
+
+      <div class="date-line">${fmtDate(new Date())}</div>
+
+      <div style="padding:10px 20px 0;position:relative">
+        <div id="year-display" style="font-family:'Playfair Display',serif;font-size:80px;font-weight:700;color:#c8a055;line-height:1;letter-spacing:-0.02em;animation:yearin 0.8s ease forwards">${album.year}</div>
+        <div style="width:40px;height:1px;background:rgba(200,160,85,0.3);margin:6px 0 8px"></div>
+      </div>
+
+      <div class="listener-count">
+        <div class="listener-dot"></div>
+        <span><span class="listener-num">${album.listeners.toLocaleString()}</span> listening today</span>
+      </div>
+
+      <div class="hero">
+        <div class="vinyl" id="vinyl">
+          <div class="vinyl-label">
+            <div class="vinyl-hole"></div>
+          </div>
+        </div>
+        <div class="album-info">
+          <div class="album-title">${album.album}</div>
+          <div class="album-artist">${album.artist} · ${album.year}</div>
+          <div class="album-tags">
+            ${album.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="now-playing">
+        <div class="np-label">Now playing</div>
+        <div class="np-name" id="np-name">${album.tracks[0].title}</div>
+        <div class="prog-rail">
+          <div class="prog-fill" id="prog"></div>
+        </div>
+        <div class="dots">
+          <div class="dot active" id="dot-0"></div>
+          <div class="dot" id="dot-1"></div>
+          <div class="dot" id="dot-2"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CREAM BODY -->
+    <div class="body">
+
+      <div class="tracks">
+        <div class="tracks-lbl">Three tracks · 30 sec each</div>
+        ${album.tracks.map((t, i) => `
+          <div class="track ${i === 0 ? 'active' : ''}" id="row-${i}">
+            <div class="tr-num ${i === 0 ? 'active' : ''}" id="trn-${i}">${i + 1}</div>
+            <div class="tr-info">
+              <div class="tr-name">${t.title}</div>
+              <div class="tr-mood">${t.mood}</div>
+            </div>
+            <div class="tr-dur" id="dur-${i}">${i === 0 ? '0:00' : '0:30'}</div>
+          </div>
+        `).join('')}
+      </div>
+
+      <div class="rx-wrap">
+        <div class="rx-lbl">How does it hit?</div>
+        <div class="rx-grid">
+          ${RX.map((r, i) => `
+            <div class="rx-btn" id="rx-${i}" onclick="tap(${i})">
+              <div class="rx-icon">${r.icon}</div>
+              <div class="rx-text">${r.text}</div>
+              <div class="rx-count" id="rc-${i}">${fmt(counts[i])}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="unlock" id="unlock">
+        <div class="unlock-title">Your listen for today</div>
+        <div class="share-card">
+          <div class="sc-day">Echoes · Day ${dayNumber}</div>
+          <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:#c8a055;line-height:1;margin:3px 0">${album.year}</div>
+          <div class="sc-album">${album.album} — ${album.artist}</div>
+          <div class="sc-checks">🎵 🎵 🎵</div>
+          <div class="sc-rx" id="share-rx"></div>
+          <div class="sc-url">echoes.app</div>
+        </div>
+        <div class="btn-row">
+          <button class="btn primary" onclick="copyShare()">
+            ↑ Share
+          </button>
+          <button class="btn secondary" onclick="openSpotify()">
+            ▶ Full album
+          </button>
+        </div>
+        <div class="copied-msg" id="copied">Copied — paste to your socials</div>
+      </div>
+
+      <div class="platforms" id="platforms">
+        <div class="plat" onclick="openSpotify()">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 01-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.622.622 0 11-.277-1.215c3.809-.87 7.077-.496 9.712 1.115a.623.623 0 01.207.857zm1.223-2.722a.779.779 0 01-1.072.257c-2.687-1.652-6.785-2.131-9.965-1.166a.779.779 0 01-.973-.517.779.779 0 01.517-.972c3.632-1.102 8.147-.568 11.236 1.326a.78.78 0 01.257 1.072zm.105-2.835C14.692 8.95 9.375 8.775 6.297 9.71a.935.935 0 11-.543-1.79c3.532-1.072 9.404-.865 13.115 1.338a.936.936 0 01-.955 1.609z"/></svg>
+          Spotify
+        </div>
+        <div class="plat" onclick="openApple()">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Apple Music
+        </div>
+        <div class="plat" onclick="openYoutube()">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          YouTube
+        </div>
+      </div>
+
+    </div><!-- end .body -->
+  `;
+
+  // kick off autoplay
+  setTimeout(() => startTrack(0), 800);
+}
+
+// ─────────────────────────────────────────────
+// AUTOPLAY ENGINE
+// ─────────────────────────────────────────────
+function startTrack(idx) {
+  current = idx;
+  progress = 0;
+
+  // fade track name
+  const np = document.getElementById('np-name');
+  np.style.opacity = '0';
+  setTimeout(() => {
+    np.textContent = album.tracks[idx].title;
+    np.style.opacity = '1';
+  }, 350);
+
+  // update dots and rows
+  for (let i = 0; i < 3; i++) {
+    const dot = document.getElementById('dot-' + i);
+    const row = document.getElementById('row-' + i);
+    const trn = document.getElementById('trn-' + i);
+    if (i < idx) {
+      dot.className = 'dot done';
+      row.className = 'track done';
+      trn.className = 'tr-num done';
+      trn.textContent = '✓';
+      document.getElementById('dur-' + i).textContent = '✓';
+    } else if (i === idx) {
+      dot.className = 'dot active';
+      row.className = 'track active';
+      trn.className = 'tr-num active';
+      trn.textContent = i + 1;
+    } else {
+      dot.className = 'dot';
+      row.className = 'track';
+      trn.className = 'tr-num';
+      trn.textContent = i + 1;
+    }
+  }
+
+  document.getElementById('vinyl').className = 'vinyl spin';
+  document.getElementById('prog').style.width = '0%';
+
+  clearInterval(timer);
+  timer = setInterval(() => {
+    progress += 0.42;
+    const pct = Math.min(Math.round(progress), 100);
+    document.getElementById('prog').style.width = pct + '%';
+
+    const secs = Math.floor(progress * 0.3);
+    document.getElementById('dur-' + idx).textContent = fmtSecs(secs);
+
+    if (progress >= 100) {
+      clearInterval(timer);
+      if (idx < 2) {
+        setTimeout(() => startTrack(idx + 1), 700);
+      } else {
+        finishAll();
+      }
+    }
+  }, 40);
+}
+
+function finishAll() {
+  document.getElementById('vinyl').className = 'vinyl';
+  const np = document.getElementById('np-name');
+  np.style.opacity = '0';
+  setTimeout(() => { np.textContent = 'All three done'; np.style.opacity = '1'; }, 350);
+
+  for (let i = 0; i < 3; i++) {
+    document.getElementById('dot-' + i).className = 'dot done';
+    document.getElementById('row-' + i).className = 'track done';
+    const trn = document.getElementById('trn-' + i);
+    trn.className = 'tr-num done';
+    trn.textContent = '✓';
+    document.getElementById('dur-' + i).textContent = '✓';
+  }
+  document.getElementById('prog').style.width = '100%';
+  document.getElementById('unlock').style.display = 'block';
+  document.getElementById('platforms').style.display = 'flex';
+  updateShareRx();
+
+  // bump listener count slightly to feel live
+  const el = document.querySelector('.listener-num');
+  if (el) {
+    const bumped = album.listeners + Math.floor(Math.random() * 12) + 1;
+    el.textContent = bumped.toLocaleString();
+  }
+}
+
+// ─────────────────────────────────────────────
+// REACTIONS
+// ─────────────────────────────────────────────
+function tap(idx) {
+  tapped[idx] = !tapped[idx];
+  counts[idx] += tapped[idx] ? 1 : -1;
+  const btn = document.getElementById('rx-' + idx);
+  btn.classList.toggle('tapped', tapped[idx]);
+  if (tapped[idx]) {
+    btn.style.transform = 'scale(1.05)';
+    setTimeout(() => btn.style.transform = '', 160);
+  }
+  document.getElementById('rc-' + idx).textContent = fmt(counts[idx]);
+  updateShareRx();
+}
+
+function updateShareRx() {
+  const rxLine = tapped
+    .map((t, i) => t ? RX[i].text : null)
+    .filter(Boolean)
+    .join(' · ');
+  const el = document.getElementById('share-rx');
+  if (el) el.textContent = rxLine;
+}
+
+// ─────────────────────────────────────────────
+// SHARE
+// ─────────────────────────────────────────────
+function copyShare() {
+  const rxLine = tapped
+    .map((t, i) => t ? RX[i].text : null)
+    .filter(Boolean)
+    .join(' · ');
+  const text =
+    'Echoes · ' + album.year + '\n' +
+    album.album + ' — ' + album.artist + '\n' +
+    '🎵 🎵 🎵' +
+    (rxLine ? '\n' + rxLine : '') +
+    '\nechoes.app';
+
+  navigator.clipboard.writeText(text).then(() => {
+    const el = document.getElementById('copied');
+    el.style.display = 'block';
+    setTimeout(() => el.style.display = 'none', 2500);
+  }).catch(() => {
+    // fallback for older browsers
+    alert(text);
+  });
+}
+
+// ─────────────────────────────────────────────
+// PLATFORM LINKS
+// ─────────────────────────────────────────────
+function openSpotify() {
+  window.open('https://open.spotify.com/album/' + album.spotify_album, '_blank');
+}
+function openApple() {
+  window.open('https://music.apple.com/album/' + album.apple_album, '_blank');
+}
+function openYoutube() {
+  window.open('https://www.youtube.com/results?search_query=' + encodeURIComponent(album.album + ' ' + album.artist + ' full album'), '_blank');
+}
+
+// ─────────────────────────────────────────────
+// INIT
+// ─────────────────────────────────────────────
+window.addEventListener('DOMContentLoaded', () => {
+  // Load albums from external JSON file
+  fetch('albums.json')
+    .then(response => response.json())
+    .then(data => {
+      ALBUMS = data;
+      setTimeout(buildUI, 400);
+    })
+    .catch(error => {
+      console.error('Error loading albums:', error);
+      document.getElementById('loading').textContent = 'Failed to load albums';
+    });
+});
+</script>
+
+</body>
+</html>

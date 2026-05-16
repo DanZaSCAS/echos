@@ -1,0 +1,3202 @@
+[
+  {
+    "date": "2026-05-16",
+    "album": "Rumours",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "tags": [
+      "Soft Rock",
+      "70s",
+      "Classic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2610,
+    "tracks": [
+      {
+        "title": "Dreams",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Go Your Own Way",
+        "mood": "Reflective"
+      },
+      {
+        "title": "The Chain",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0BwWUstDMUbgq2NYONRqlu",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-17",
+    "album": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "year": 1973,
+    "tags": [
+      "Prog Rock",
+      "70s",
+      "Conceptual"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2803,
+    "tracks": [
+      {
+        "title": "Time",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Money",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Us and Them",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4LH4d3cOWNNsVw41Gqt2kv",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-18",
+    "album": "Purple Rain",
+    "artist": "Prince",
+    "year": 1984,
+    "tags": [
+      "Pop",
+      "R&B",
+      "80s"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6110,
+    "tracks": [
+      {
+        "title": "Purple Rain",
+        "mood": "Energetic"
+      },
+      {
+        "title": "When Doves Cry",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Let's Go Crazy",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2umoqwMrmjBBPeaqgYu6J9",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-19",
+    "album": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "tags": [
+      "Pop",
+      "80s",
+      "Iconic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2691,
+    "tracks": [
+      {
+        "title": "Billie Jean",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Beat It",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Thriller",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2ANVost0y2y52ema1E9xAZ",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-20",
+    "album": "Nevermind",
+    "artist": "Nirvana",
+    "year": 1991,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Alt Rock"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4747,
+    "tracks": [
+      {
+        "title": "Smells Like Teen Spirit",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Come As You Are",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Lithium",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2guirTSEqLizK7j9i1MTTZ",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-21",
+    "album": "Ten",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Seattle"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4665,
+    "tracks": [
+      {
+        "title": "Alive",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Jeremy",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Even Flow",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5B4PYA7wNN4WdEXdIJu58a",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-22",
+    "album": "Substance",
+    "artist": "New Order",
+    "year": 1987,
+    "tags": [
+      "New Wave",
+      "80s",
+      "Electronic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3319,
+    "tracks": [
+      {
+        "title": "Blue Monday",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Bizarre Love Triangle",
+        "mood": "Reflective"
+      },
+      {
+        "title": "True Faith",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6iHuSGy6pq4tNGFV3ZVPtl",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-23",
+    "album": "Rebel Yell",
+    "artist": "Billy Idol",
+    "year": 1983,
+    "tags": [
+      "Rock",
+      "80s",
+      "Punky"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4511,
+    "tracks": [
+      {
+        "title": "Rebel Yell",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Eyes Without a Face",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Flesh for Fantasy",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2FZNWUmgRoP8uJZBaHJdfj",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-24",
+    "album": "Kick",
+    "artist": "INXS",
+    "year": 1987,
+    "tags": [
+      "Rock",
+      "80s",
+      "Australian"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3594,
+    "tracks": [
+      {
+        "title": "Need You Tonight",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Never Tear Us Apart",
+        "mood": "Reflective"
+      },
+      {
+        "title": "New Sensation",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "7cuwWzS0oiApEt2fpKafkX",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-25",
+    "album": "Disintegration",
+    "artist": "The Cure",
+    "year": 1989,
+    "tags": [
+      "Gothic Rock",
+      "80s",
+      "Atmospheric"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6877,
+    "tracks": [
+      {
+        "title": "Lovesong",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Pictures of You",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Fascination Street",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6vQB3ZBxnQPP3jQcGV2qzg",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-26",
+    "album": "Violator",
+    "artist": "Depeche Mode",
+    "year": 1990,
+    "tags": [
+      "Synth Pop",
+      "90s",
+      "Dark"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6214,
+    "tracks": [
+      {
+        "title": "Enjoy the Silence",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Policy of Truth",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Personal Jesus",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0Tg76MY2wNK4j37iCb6qyH",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-27",
+    "album": "Dookie",
+    "artist": "Green Day",
+    "year": 1994,
+    "tags": [
+      "Punk",
+      "90s",
+      "Fast"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4435,
+    "tracks": [
+      {
+        "title": "Basket Case",
+        "mood": "Energetic"
+      },
+      {
+        "title": "When I Come Around",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Longview",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4uG8q3GPuWHQlRbswMIRS6",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-28",
+    "album": "Jagged Little Pill",
+    "artist": "Alanis Morissette",
+    "year": 1995,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Cathartic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5579,
+    "tracks": [
+      {
+        "title": "You Oughta Know",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Ironic",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Hand in My Pocket",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5Ap3F8CxjjsQKZGASDcHNA",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-29",
+    "album": "The Joshua Tree",
+    "artist": "U2",
+    "year": 1987,
+    "tags": [
+      "Rock",
+      "80s",
+      "Anthemic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2261,
+    "tracks": [
+      {
+        "title": "With or Without You",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Where the Streets Have No Name",
+        "mood": "Reflective"
+      },
+      {
+        "title": "I Still Haven't Found What I'm Looking For",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5vBZRYu2GLA65nfxBvG1a7",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-30",
+    "album": "The Queen Is Dead",
+    "artist": "The Smiths",
+    "year": 1986,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5383,
+    "tracks": [
+      {
+        "title": "There Is a Light That Never Goes Out",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Bigmouth Strikes Again",
+        "mood": "Reflective"
+      },
+      {
+        "title": "The Boy with the Thorn in His Side",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5Y0p2XCgRRIjna91aQE8q7",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-05-31",
+    "album": "Licensed to Ill",
+    "artist": "Beastie Boys",
+    "year": 1986,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5400,
+    "tracks": [
+      {
+        "title": "Fight for Your Right",
+        "mood": "Energetic"
+      },
+      {
+        "title": "No Sleep Till Brooklyn",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Brass Monkey",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "11oR0ZuqB3ucZwb5TGbZxb",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-01",
+    "album": "The Chronic",
+    "artist": "Dr. Dre",
+    "year": 1992,
+    "tags": [
+      "Hip-Hop",
+      "90s",
+      "West Coast"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3276,
+    "tracks": [
+      {
+        "title": "Nuthin' but a 'G' Thang",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Let Me Ride",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Fuck Wit Dre Day",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2V5rhszUpCudPcb01zevOt",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-02",
+    "album": "Saturday Night Fever",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5554,
+    "tracks": [
+      {
+        "title": "Stayin' Alive",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Night Fever",
+        "mood": "Reflective"
+      },
+      {
+        "title": "How Deep Is Your Love",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "1eDhJU7ZyNqDpMfRhOSGKG",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-03",
+    "album": "(What's the Story) Morning Glory?",
+    "artist": "Oasis",
+    "year": 1995,
+    "tags": [
+      "Britpop",
+      "90s",
+      "Anthemic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6717,
+    "tracks": [
+      {
+        "title": "Wonderwall",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Don't Look Back in Anger",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Champagne Supernova",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6tOe4eAF8xNhEkl9WyvsE4",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-04",
+    "album": "OK Computer",
+    "artist": "Radiohead",
+    "year": 1997,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Cerebral"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6757,
+    "tracks": [
+      {
+        "title": "Paranoid Android",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Karma Police",
+        "mood": "Reflective"
+      },
+      {
+        "title": "No Surprises",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6dVIqQ8qmQ5GBnJ9shOYGE",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-05",
+    "album": "Mezzanine",
+    "artist": "Massive Attack",
+    "year": 1998,
+    "tags": [
+      "Trip-Hop",
+      "90s",
+      "Dark"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5675,
+    "tracks": [
+      {
+        "title": "Teardrop",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Angel",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Inertia Creeps",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "49MNmJhZQewjt06rpwp6QR",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-06",
+    "album": "Frogstomp",
+    "artist": "Silverchair",
+    "year": 1995,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6287,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4kp8sfeCDUMm4JKRdrD3aC",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-07",
+    "album": "East",
+    "artist": "Cold Chisel",
+    "year": 1980,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3914,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4WQVLiXpiYlFpKXCyheZU3",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-08",
+    "album": "Homework",
+    "artist": "Daft Punk",
+    "year": 1997,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3333,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5uRdvUR7xCnHmUW8n64n9y",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-09",
+    "album": "Siamese Dream",
+    "artist": "The Smashing Pumpkins",
+    "year": 1993,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Dreamy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6281,
+    "tracks": [
+      {
+        "title": "Today",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Cherub Rock",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Disarm",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0bQglEvsHphrS19FGODEGo",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-10",
+    "album": "Woodface",
+    "artist": "Crowded House",
+    "year": 1991,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5940,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "1QSoW668F9DVj8Rk9azF7h",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-11",
+    "album": "Parklife",
+    "artist": "Blur",
+    "year": 1994,
+    "tags": [
+      "Britpop",
+      "90s",
+      "Cheeky"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5014,
+    "tracks": [
+      {
+        "title": "Girls & Boys",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Parklife",
+        "mood": "Reflective"
+      },
+      {
+        "title": "End of a Century",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0DBkFC6739trhCoVreZyds",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-12",
+    "album": "Urban Hymns",
+    "artist": "The Verve",
+    "year": 1997,
+    "tags": [
+      "Britpop",
+      "90s",
+      "Orchestral"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3679,
+    "tracks": [
+      {
+        "title": "Bitter Sweet Symphony",
+        "mood": "Energetic"
+      },
+      {
+        "title": "The Drugs Don't Work",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Lucky Man",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "52AeC4gwbxDfFlLHgK1ByD",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-13",
+    "album": "Superunknown",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Heavy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6411,
+    "tracks": [
+      {
+        "title": "Black Hole Sun",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Spoonman",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Fell on Black Days",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4K8bxkPDa5HENw0TK7WxJh",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-14",
+    "album": "Dirt",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Sludgy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3555,
+    "tracks": [
+      {
+        "title": "Them Bones",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Would?",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Rooster",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "58NXIEYqmq5dQHg9nV9duM",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-15",
+    "album": "The Colour and the Shape",
+    "artist": "Foo Fighters",
+    "year": 1997,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Dynamic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5353,
+    "tracks": [
+      {
+        "title": "Everlong",
+        "mood": "Energetic"
+      },
+      {
+        "title": "My Hero",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Monkey Wrench",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "30ly6F6Xl0TKmyBCU50Khv",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-16",
+    "album": "Automatic for the People",
+    "artist": "R.E.M.",
+    "year": 1992,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Melancholic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2013,
+    "tracks": [
+      {
+        "title": "Everybody Hurts",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Man on the Moon",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Nightswimming",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0BiNb8HYR4JvuxUa31Z58Q",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-17",
+    "album": "Ray of Light",
+    "artist": "Madonna",
+    "year": 1998,
+    "tags": [
+      "Pop",
+      "90s",
+      "Spiritual"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6641,
+    "tracks": [
+      {
+        "title": "Frozen",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Ray of Light",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Nothing Really Matters",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6cuNyrSmRjBeekioLdLkvI",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-18",
+    "album": "Play",
+    "artist": "Moby",
+    "year": 1999,
+    "tags": [
+      "Electronic",
+      "90s",
+      "Soulful"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4602,
+    "tracks": [
+      {
+        "title": "Porcelain",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Natural Blues",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Why Does My Heart Feel So Bad?",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "7qvYfamctvrBcAKk1JESCT",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-19",
+    "album": "Dummy",
+    "artist": "Portishead",
+    "year": 1994,
+    "tags": [
+      "Trip-Hop",
+      "90s",
+      "Cinematic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6369,
+    "tracks": [
+      {
+        "title": "Sour Times",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Glory Box",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Wandering Star",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3539EbNgIdEDGBKkUf4wno",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-20",
+    "album": "Endtroducing.....",
+    "artist": "DJ Shadow",
+    "year": 1996,
+    "tags": [
+      "Instrumental Hip-Hop",
+      "90s",
+      "Sample-based"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4887,
+    "tracks": [
+      {
+        "title": "Building Steam with a Grain of Salt",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Midnight in a Perfect World",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Stem/Long Stem",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4tUVkNYSFrrEqqrxBQW9PN",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-21",
+    "album": "Fat of the Land",
+    "artist": "The Prodigy",
+    "year": 1997,
+    "tags": [
+      "Big Beat",
+      "90s",
+      "Aggressive"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4311,
+    "tracks": [
+      {
+        "title": "Firestarter",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Breathe",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Smack My Bitch Up",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2qivROlvQ8BcUKTaCA7dL2",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-22",
+    "album": "So Tonight That I Might See",
+    "artist": "Mazzy Star",
+    "year": 1993,
+    "tags": [
+      "Dream Pop",
+      "90s",
+      "Hazy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3742,
+    "tracks": [
+      {
+        "title": "Fade into You",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Blue Flower",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Halah",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5K18gTgac0q6Jma5HkV1vA",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-23",
+    "album": "Core",
+    "artist": "Stone Temple Pilots",
+    "year": 1992,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Groovy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5959,
+    "tracks": [
+      {
+        "title": "Plush",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Sex Type Thing",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Wicked Garden",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5kxuokOacguIqDJRh1ZXRC",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-24",
+    "album": "Sixteen Stone",
+    "artist": "Bush",
+    "year": 1994,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Polished"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5828,
+    "tracks": [
+      {
+        "title": "Glycerine",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Comedown",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Machinehead",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2EVR73AnIDeYLxVDJIqObQ",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-25",
+    "album": "Soup",
+    "artist": "Blind Melon",
+    "year": 1995,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6398,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "1oFb2lITfburNYlKeyGnMO",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-26",
+    "album": "Throwing Copper",
+    "artist": "Live",
+    "year": 1994,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4145,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4ZsG3ifn9sIcrFT1ecw0gF",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-27",
+    "album": "Fumbling Towards Ecstasy",
+    "artist": "Sarah McLachlan",
+    "year": 1993,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2589,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6mQQnaOYSffJ03SbPe0ezg",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-28",
+    "album": "London Calling",
+    "artist": "The Clash",
+    "year": 1979,
+    "tags": [
+      "Punk",
+      "70s",
+      "Diverse"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2152,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6FCzvataOZh68j8OKzOt9a",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-29",
+    "album": "A Night at the Opera",
+    "artist": "Queen",
+    "year": 1975,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5927,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6X9k3hSsvQck2OfKYdBbXr",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-06-30",
+    "album": "Low",
+    "artist": "David Bowie",
+    "year": 1977,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5846,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2de6LD7eOW8zrlorbS28na",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-01",
+    "album": "Parallel Lines",
+    "artist": "Blondie",
+    "year": 1978,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5677,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4M6s2jbhKWEcOdXZ8WiHts",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-02",
+    "album": "Rio",
+    "artist": "Duran Duran",
+    "year": 1982,
+    "tags": [
+      "New Wave",
+      "80s",
+      "Glamorous"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4315,
+    "tracks": [
+      {
+        "title": "Rio",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Hungry Like the Wolf",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Save a Prayer",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "02tfQwJSOLP77oCd9U8bqm",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-03",
+    "album": "Songs from the Big Chair",
+    "artist": "Tears for Fears",
+    "year": 1985,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6665,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3myPwaMYjdwhtq0nFgeG6W",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-04",
+    "album": "Synchronicity",
+    "artist": "The Police",
+    "year": 1983,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5458,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5W9OT0a5iZlBr83a9WMKFY",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-05",
+    "album": "1984",
+    "artist": "Van Halen",
+    "year": 1984,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5072,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3REUXdj5OPKhuDTrTtCBU0",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-06",
+    "album": "Born in the U.S.A.",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "tags": [
+      "Rock",
+      "80s",
+      "Working Class"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3137,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0PMasrHdpaoIRuHuhHp72O",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-07",
+    "album": "Sports",
+    "artist": "Huey Lewis and the News",
+    "year": 1983,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2862,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5jyfyM8Cinnh05OswtWv41",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-08",
+    "album": "Treasure",
+    "artist": "Cocteau Twins",
+    "year": 1984,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6933,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "7pBPB9vwqCMLKNmUCK4k62",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-09",
+    "album": "Hounds of Love",
+    "artist": "Kate Bush",
+    "year": 1985,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5679,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5G5UwqPsxDKpxJLX4xsyuh",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-10",
+    "album": "Ocean Rain",
+    "artist": "Echo & the Bunnymen",
+    "year": 1984,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6816,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "43jEYhOEU6eWL51lk4l3M7",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-11",
+    "album": "Juju",
+    "artist": "Siouxsie and the Banshees",
+    "year": 1981,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5275,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5OEum65e1HMGX51Ifu51Wb",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-12",
+    "album": "Diesel and Dust",
+    "artist": "Midnight Oil",
+    "year": 1987,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5569,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "243XzHQegX82bPnUVQ0SPV",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-13",
+    "album": "Business as Usual",
+    "artist": "Men at Work",
+    "year": 1981,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2888,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4HDJMKkwAMVFewqfZcmf84",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-14",
+    "album": "Internationalist",
+    "artist": "Powderfinger",
+    "year": 1998,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2953,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "27QqOCHuqkVqGPqxFU1Bhj",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-15",
+    "album": "Human Frailty",
+    "artist": "Hunters & Collectors",
+    "year": 1986,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4741,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5CUPQnK4Lz700cLKvo8SNZ",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-16",
+    "album": "Appetite for Destruction",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "tags": [
+      "Hard Rock",
+      "80s",
+      "Raw"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4983,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "28yHV3Gdg30AiB8h8em1eW",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-17",
+    "album": "Hotel California",
+    "artist": "The Eagles",
+    "year": 1976,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2854,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2widuo17g5CEC66IbzveRu",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-18",
+    "album": "Bat Out of Hell",
+    "artist": "Meat Loaf",
+    "year": 1977,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6252,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6mvI80w5r78niBmwtu7RF9",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-19",
+    "album": "Ready to Die",
+    "artist": "The Notorious B.I.G.",
+    "year": 1994,
+    "tags": [
+      "Hip-Hop",
+      "90s",
+      "East Coast"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2777,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2HTbQ0RHwukKVXAlTmCZP2",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-20",
+    "album": "Illmatic",
+    "artist": "Nas",
+    "year": 1994,
+    "tags": [
+      "Hip-Hop",
+      "90s",
+      "NYC"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3235,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3kEtdS2pH6hKcMU9Wioob1",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-21",
+    "album": "Enter the Wu-Tang (36 Chambers)",
+    "artist": "Wu-Tang Clan",
+    "year": 1993,
+    "tags": [
+      "Hip-Hop",
+      "90s",
+      "Gritty"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5920,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3tQd5mwBtVyxCoEo4htGAV",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-22",
+    "album": "Moon Safari",
+    "artist": "Air",
+    "year": 1998,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2870,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "206GTDefY2qRMQxYXmfb0a",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-23",
+    "album": "Music Has the Right to Children",
+    "artist": "Boards of Canada",
+    "year": 1998,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2113,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6LZiNXaDvhzvnXUubVOmNU",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-24",
+    "album": "Version 2.0",
+    "artist": "Garbage",
+    "year": 1998,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6102,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3poVlFX7lPm5Q7XKsOGEwk",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-25",
+    "album": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1999,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4657,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2Y9IRtehByVkegoD7TcLfi",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-26",
+    "album": "The Velvet Rope",
+    "artist": "Janet Jackson",
+    "year": 1997,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5931,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "1uFp52Q9EXLNA6DTRYnpTj",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-27",
+    "album": "Celebrity Skin",
+    "artist": "Hole",
+    "year": 1998,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5951,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2KE8WCHtD8qnAxXeIzNEId",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-28",
+    "album": "Different Class",
+    "artist": "Pulp",
+    "year": 1995,
+    "tags": [
+      "Britpop",
+      "90s",
+      "Social"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6659,
+    "tracks": [
+      {
+        "title": "Common People",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Disco 2000",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Sorted for E's & Wizz",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3ly9T2L4pqTZijFgQssd3x",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-29",
+    "album": "Is This It",
+    "artist": "The Strokes",
+    "year": 2001,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5179,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2k8KgmDp9oHrmu0MIj4XDE",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-30",
+    "album": "Doolittle",
+    "artist": "Pixies",
+    "year": 1989,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2067,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0DQyTVcDhK9wm0f6RaErWO",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-07-31",
+    "album": "Grace",
+    "artist": "Jeff Buckley",
+    "year": 1994,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5547,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "7yQtjAjhtNi76KRu05XWFS",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-01",
+    "album": "New Miserable Experience",
+    "artist": "Gin Blossoms",
+    "year": 1992,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2188,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "484pzryEPqn6KSMLtP2c4f",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-02",
+    "album": "Highly Evolved",
+    "artist": "The Vines",
+    "year": 2002,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4635,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "14rRGdr4K5UoaEFVw9jqBG",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-03",
+    "album": "American Football",
+    "artist": "American Football",
+    "year": 1999,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3510,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "62jgtzhVR1a62qANmh5BU0",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-04",
+    "album": "Mezzanine",
+    "artist": "Massive Attack",
+    "year": 1998,
+    "tags": [
+      "Trip-Hop",
+      "90s",
+      "Dark"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6378,
+    "tracks": [
+      {
+        "title": "Teardrop",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Angel",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Inertia Creeps",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "49MNmJhZQewjt06rpwp6QR",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-05",
+    "album": "Frogstomp",
+    "artist": "Silverchair",
+    "year": 1995,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4044,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4kp8sfeCDUMm4JKRdrD3aC",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-06",
+    "album": "East",
+    "artist": "Cold Chisel",
+    "year": 1980,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4490,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4WQVLiXpiYlFpKXCyheZU3",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-07",
+    "album": "Homework",
+    "artist": "Daft Punk",
+    "year": 1997,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2577,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5uRdvUR7xCnHmUW8n64n9y",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-08",
+    "album": "Siamese Dream",
+    "artist": "The Smashing Pumpkins",
+    "year": 1993,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Dreamy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6517,
+    "tracks": [
+      {
+        "title": "Today",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Cherub Rock",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Disarm",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0bQglEvsHphrS19FGODEGo",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-09",
+    "album": "Woodface",
+    "artist": "Crowded House",
+    "year": 1991,
+    "tags": [
+      "Nostalgia",
+      "Classic",
+      "Cultural Imprint"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5572,
+    "tracks": [
+      {
+        "title": "Track One",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Track Two",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Track Three",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "1QSoW668F9DVj8Rk9azF7h",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-10",
+    "album": "Parklife",
+    "artist": "Blur",
+    "year": 1994,
+    "tags": [
+      "Britpop",
+      "90s",
+      "Cheeky"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3269,
+    "tracks": [
+      {
+        "title": "Girls & Boys",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Parklife",
+        "mood": "Reflective"
+      },
+      {
+        "title": "End of a Century",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0DBkFC6739trhCoVreZyds",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-11",
+    "album": "Urban Hymns",
+    "artist": "The Verve",
+    "year": 1997,
+    "tags": [
+      "Britpop",
+      "90s",
+      "Orchestral"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5134,
+    "tracks": [
+      {
+        "title": "Bitter Sweet Symphony",
+        "mood": "Energetic"
+      },
+      {
+        "title": "The Drugs Don't Work",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Lucky Man",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "52AeC4gwbxDfFlLHgK1ByD",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-12",
+    "album": "Superunknown",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Heavy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5228,
+    "tracks": [
+      {
+        "title": "Black Hole Sun",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Spoonman",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Fell on Black Days",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4K8bxkPDa5HENw0TK7WxJh",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-13",
+    "album": "Dirt",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Sludgy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2409,
+    "tracks": [
+      {
+        "title": "Them Bones",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Would?",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Rooster",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "58NXIEYqmq5dQHg9nV9duM",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-14",
+    "album": "The Colour and the Shape",
+    "artist": "Foo Fighters",
+    "year": 1997,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Dynamic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6672,
+    "tracks": [
+      {
+        "title": "Everlong",
+        "mood": "Energetic"
+      },
+      {
+        "title": "My Hero",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Monkey Wrench",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "30ly6F6Xl0TKmyBCU50Khv",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-15",
+    "album": "Automatic for the People",
+    "artist": "R.E.M.",
+    "year": 1992,
+    "tags": [
+      "Alt Rock",
+      "90s",
+      "Melancholic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5655,
+    "tracks": [
+      {
+        "title": "Everybody Hurts",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Man on the Moon",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Nightswimming",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "0BiNb8HYR4JvuxUa31Z58Q",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-16",
+    "album": "Ray of Light",
+    "artist": "Madonna",
+    "year": 1998,
+    "tags": [
+      "Pop",
+      "90s",
+      "Spiritual"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2044,
+    "tracks": [
+      {
+        "title": "Frozen",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Ray of Light",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Nothing Really Matters",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "6cuNyrSmRjBeekioLdLkvI",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-17",
+    "album": "Play",
+    "artist": "Moby",
+    "year": 1999,
+    "tags": [
+      "Electronic",
+      "90s",
+      "Soulful"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4229,
+    "tracks": [
+      {
+        "title": "Porcelain",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Natural Blues",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Why Does My Heart Feel So Bad?",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "7qvYfamctvrBcAKk1JESCT",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-18",
+    "album": "Dummy",
+    "artist": "Portishead",
+    "year": 1994,
+    "tags": [
+      "Trip-Hop",
+      "90s",
+      "Cinematic"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6986,
+    "tracks": [
+      {
+        "title": "Sour Times",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Glory Box",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Wandering Star",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "3539EbNgIdEDGBKkUf4wno",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-19",
+    "album": "Endtroducing.....",
+    "artist": "DJ Shadow",
+    "year": 1996,
+    "tags": [
+      "Instrumental Hip-Hop",
+      "90s",
+      "Sample-based"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 3879,
+    "tracks": [
+      {
+        "title": "Building Steam with a Grain of Salt",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Midnight in a Perfect World",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Stem/Long Stem",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "4tUVkNYSFrrEqqrxBQW9PN",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-20",
+    "album": "Fat of the Land",
+    "artist": "The Prodigy",
+    "year": 1997,
+    "tags": [
+      "Big Beat",
+      "90s",
+      "Aggressive"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 2024,
+    "tracks": [
+      {
+        "title": "Firestarter",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Breathe",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Smack My Bitch Up",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2qivROlvQ8BcUKTaCA7dL2",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-21",
+    "album": "So Tonight That I Might See",
+    "artist": "Mazzy Star",
+    "year": 1993,
+    "tags": [
+      "Dream Pop",
+      "90s",
+      "Hazy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 4594,
+    "tracks": [
+      {
+        "title": "Fade into You",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Blue Flower",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Halah",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5K18gTgac0q6Jma5HkV1vA",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-22",
+    "album": "Core",
+    "artist": "Stone Temple Pilots",
+    "year": 1992,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Groovy"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 5138,
+    "tracks": [
+      {
+        "title": "Plush",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Sex Type Thing",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Wicked Garden",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "5kxuokOacguIqDJRh1ZXRC",
+    "apple_album": ""
+  },
+  {
+    "date": "2026-08-23",
+    "album": "Sixteen Stone",
+    "artist": "Bush",
+    "year": 1994,
+    "tags": [
+      "Grunge",
+      "90s",
+      "Polished"
+    ],
+    "wash": [
+      "#c8a055",
+      "#8a5a10"
+    ],
+    "listeners": 6261,
+    "tracks": [
+      {
+        "title": "Glycerine",
+        "mood": "Energetic"
+      },
+      {
+        "title": "Comedown",
+        "mood": "Reflective"
+      },
+      {
+        "title": "Machinehead",
+        "mood": "Atmospheric"
+      }
+    ],
+    "spotify_album": "2EVR73AnIDeYLxVDJIqObQ",
+    "apple_album": ""
+  }
+]

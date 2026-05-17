@@ -1,7 +1,7 @@
-// Spinside Service Worker
+// Echoes Service Worker
 // This file makes the app installable and work offline
 
-const CACHE = 'spinside-v1';
+const CACHE = 'echoes-v1';
 const ASSETS = [
   '/',
   '/index.html',
